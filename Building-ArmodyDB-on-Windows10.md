@@ -9,4 +9,4 @@
 
 Above should serve as a check list if you have already installed vs2019.and it's the minimal packages needed to get started with building ArmodyDB on Windows 10.
 
-![visual studio minial packages 2019](https://www.dropbox.com/s/3u6rgsboxlkg0k9/remmina_192.168.8.125_192.168.8.125_2019115-15556.840822.png?dl=0)
+![visual studio minial packages 2019](https://www.dropbox.com/s/3u6rgsboxlkg0k9/remmina_192.168.8.125_192.168.8.125_2019115-15556.840822.png?dl=1)
