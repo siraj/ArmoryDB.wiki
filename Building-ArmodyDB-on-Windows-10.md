@@ -26,10 +26,9 @@ cd vcpkg
 bootstrap-vcpkg.bat
 vcpkg integrate install
 vcpkg instal libwebsockets --head
- 
 ```
 - Build ArmodyDB on Windows 10
 ```bash
-cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows
+cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_CXX_FLAGS="/MP" -DCMAKE_C_FLAGS="/MP" -verbosity:quiet
 msbuild -m -p:BuildInParallel=true ALL_BUILD.vcxproj
 ```
