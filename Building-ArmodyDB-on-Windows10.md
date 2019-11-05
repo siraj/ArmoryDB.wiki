@@ -9,4 +9,26 @@
 
 Above should serve as a check list if you have already installed vs2019.and it's the minimal packages needed to get started with building ArmodyDB on Windows 10.
 
-![visual studio minial packages 2019](https://www.dropbox.com/s/3u6rgsboxlkg0k9/remmina_192.168.8.125_192.168.8.125_2019115-15556.840822.png?dl=1)
+- Clone and Setup ArmodyDB and Build Environment.
+
+```bash
+%comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
+cd c:\projects\
+git clone https://github.com/BlockSettle/ArmoryDB.git
+cd c:\projects\ArmoryDB
+mkdir build
+```
+- Build VCPKG inside the build root.
+
+```bash
+git clone https://github.com/Microsoft/vcpkg.git
+cd vcpkg
+bootstrap-vcpkg.bat
+vcpkg integrate install
+vcpkg instal libwebsockets --head 
+```
+- Build ArmodyDB on Windows 10
+```bash
+cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows
+msbuild -m -p:BuildInParallel=true ALL_BUILD.vcxproj
+```
