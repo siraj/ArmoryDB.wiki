@@ -28,7 +28,7 @@ git clone https://github.com/Microsoft/vcpkg.git
 cd vcpkg
 bootstrap-vcpkg.bat
 vcpkg integrate install
-vcpkg instal libwebsockets --head
+vcpkg install libwebsockets --head
 ```
 - Build ArmodyDB on Windows 10
 ```bash
