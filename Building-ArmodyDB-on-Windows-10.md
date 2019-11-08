@@ -35,3 +35,10 @@ vcpkg install libwebsockets --head
 cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_CXX_FLAGS="/MP" -DCMAKE_C_FLAGS="/MP" -verbosity:quiet
 msbuild -m -p:BuildInParallel=true ALL_BUILD.vcxproj
 ```
+
+## TroubleShooting
+* Notes VS217 Community Editon.
+
+- Make sure you are in the base source folder : c:\dev\vcpkg or c:\project\vcpkg
+- Remove the failing build : vcpkg remove libwebsockets
+- Rebuild with : vcpkg Libwebsockets --head
