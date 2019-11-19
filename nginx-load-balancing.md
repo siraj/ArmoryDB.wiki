@@ -27,13 +27,13 @@ map $http_upgrade $connection_upgrade {
     upstream snpubs-test {
 	least_conn;
 	server 192.168.8.107:19001 weight=2;
-	server 192.168.8.107:19001;
+	server 192.168.8.108:19001;
     }
 
     upstream snpubs-main {
 	least_conn;
-	server 192.168.8.107:19001 weight=2;
-	server 192.168.8.107:19001;
+	server 192.168.8.110:19001 weight=2;
+	server 192.168.8.111:19001;
     }
 
     server {
