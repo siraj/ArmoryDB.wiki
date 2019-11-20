@@ -1,7 +1,8 @@
 # BlockSettle - `ArmoryDB` fork
 
-A fork of [Armory](https://github.com/goatpig/BitcoinArmory) that only produces
-`ArmoryDB`, the headless binary.
+This is a fork of [ArmoryDB](https://github.com/goatpig/BitcoinArmory) that produces
+a headless runtime of `ArmoryDB`. The wallet and trading platfrom from [blocksettle.com](http://blocksettle.com/) fully
+fully supports this version of ArmoryDB, and provided all the required UI tools to interact with the the backend.
 
 ## `ArmoryDB`
 
