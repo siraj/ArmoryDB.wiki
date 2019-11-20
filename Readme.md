@@ -30,7 +30,7 @@ and example command would look like this.
 #if you saved all your settings to bitcoin.conf
 ./bitcoind --conf=/home/<your_path>/.bitcon/bitcon.conf 
 ```
-## ArmoryDB connection design
+### ArmoryDB connection design
 
 ArmoryDB *must* run alongside the Bitcoin Core node. This is because ArmoryDB
 does a memory map on the blockchain files. This can only be done if ArmoryDB
@@ -46,7 +46,8 @@ daemon or logging into the ArmoryDB machine remotely via VPN. Talking to
 ArmoryDB is done via JSON-encoded packets, as seen in the `armoryd` project.
 For more information about `ArmoryDB` and the command-line parameters, see:
 
-https://btcarmory.com/docs/faq
+### Start ArmoryDB headless Server.
+By default it will try to connect to your runnining bitcoin core RPC API, and also read data from your bitcoin core block files on your disk. if your bitcoin core configuration differs from the default and you have setup data directories on non standard locations, then you will also have to tell armorydb using command-line parameters or using a config file where it can locate the block files downloaded by bitcoin core. The supported parameters are listed at [Armorydb FAQ](https://btcarmory.com/docs/faq)
 
 `ArmoryDB` works by reading the blockchain downloaded by Bitcoin Core and
 finding any transactions relevant to the wallets loaded into Armory. This means
