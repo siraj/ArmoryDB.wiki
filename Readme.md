@@ -44,7 +44,6 @@ It is possible for Armory and other clients to talk to ArmoryDB remotely.
 Possibilities for reaching ArmoryDB include placing ArmoryDB behind an HTTP
 daemon or logging into the ArmoryDB machine remotely via VPN. Talking to
 ArmoryDB is done via JSON-encoded packets, as seen in the `armoryd` project.
-For more information about `ArmoryDB` and the command-line parameters, see:
 
 `ArmoryDB` works by reading the blockchain downloaded by Bitcoin Core and
 finding any transactions relevant to the wallets loaded into Armory. This means
