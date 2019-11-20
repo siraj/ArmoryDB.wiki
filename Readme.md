@@ -17,7 +17,17 @@ sudo apt-get install armorydb
 For more information and other available packages please visit our Launchpad page [launchpad.net/BlockSettle] (https://launchpad.net/~blocksettle/+archive/ubuntu/armorydb )
 
 ## Running `ArmoryDB`
-Before you can run Armorydb you have to make sure you have successfully setup bitcoin core on your system and fully synced. you can download the bitcoin core for your distribution from [bitcoin.org](https://bitcoin.org/en/download). You can select between "testnet" and "mainnet" depending on what you want to do. Optionally if you whish to save your bitcon core settings you can use [Bitcoin Core Config Generator](https://jlopp.github.io/bitcoin-core-config-generator/) to easily create a fully functional bitcon.conf file online.
+Before you can run Armorydb you have to make sure you have successfully setup bitcoin core on your system and fully synced. you can download the bitcoin core for your distribution from [bitcoin.org](https://bitcoin.org/en/download). You can select between "testnet" and "mainnet" depending on what you want to do. Optionally if you whish to save your bitcon core settings you can use [Bitcoin Core Config Generator](https://jlopp.github.io/bitcoin-core-config-generator/) to easily create a fully functional bitcon.conf file online. Please note that following parameters are important. 
+
+* enable server=1 or --server
+* disablewallert=0 
+* --rest.
+* --testnet or --mainnet.
+
+and example command would look like this.
+```bash
+./bitcoind --server --testnet --rest
+```
 
 For more information about `ArmoryDB` and the command-line parameters, see:
 
