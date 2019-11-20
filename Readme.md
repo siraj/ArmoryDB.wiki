@@ -52,7 +52,7 @@ recompilation.) An example file that mirrors the default parameters used by
 Armory can be seen below. Yeah!
 
 ```
-db-type="DB_FULL"
+db-type="DB_SUPER"
 cookie=1
 satoshi-datadir="/home/snakamoto/.bitcoin/blocks""
 datadir="/home/snakamoto/Armory/"
