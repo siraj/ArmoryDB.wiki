@@ -30,7 +30,20 @@ and example command would look like this.
 #if you saved all your settings to bitcoin.conf
 ./bitcoind --conf=/home/<your_path>/.bitcon/bitcon.conf 
 ```
+## ArmoryDB connection design
 
+ArmoryDB *must* run alongside the Bitcoin Core node. This is because ArmoryDB
+does a memory map on the blockchain files. This can only be done if ArmoryDB
+and the node are running on the same OS and, ideally, on the same storage
+device. The IP address of the Core node is hardcoded (localhost) and can't be
+changed without recompiling Armory (and changing the design at your own risk!).
+Only the node's port can be changed via the `satoshirpc-port` parameter. This
+design may be changed in the future.
+
+It is possible for Armory and other clients to talk to ArmoryDB remotely.
+Possibilities for reaching ArmoryDB include placing ArmoryDB behind an HTTP
+daemon or logging into the ArmoryDB machine remotely via VPN. Talking to
+ArmoryDB is done via JSON-encoded packets, as seen in the `armoryd` project.
 For more information about `ArmoryDB` and the command-line parameters, see:
 
 https://btcarmory.com/docs/faq
@@ -72,21 +85,6 @@ satoshi-datadir="/home/snakamoto/.bitcoin/blocks""
 datadir="/home/snakamoto/Armory/"
 dbdir="/home/snakamoto/Armory/databases"
 ```
-
-## ArmoryDB connection design
-
-ArmoryDB *must* run alongside the Bitcoin Core node. This is because ArmoryDB
-does a memory map on the blockchain files. This can only be done if ArmoryDB
-and the node are running on the same OS and, ideally, on the same storage
-device. The IP address of the Core node is hardcoded (localhost) and can't be
-changed without recompiling Armory (and changing the design at your own risk!).
-Only the node's port can be changed via the `satoshirpc-port` parameter. This
-design may be changed in the future.
-
-It is possible for Armory and other clients to talk to ArmoryDB remotely.
-Possibilities for reaching ArmoryDB include placing ArmoryDB behind an HTTP
-daemon or logging into the ArmoryDB machine remotely via VPN. Talking to
-ArmoryDB is done via JSON-encoded packets, as seen in the `armoryd` project.
 
 ## Build instructions
 
