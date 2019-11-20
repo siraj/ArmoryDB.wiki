@@ -78,7 +78,7 @@ ArmoryDB config file (`armorydb.conf`). The file will set the parameters every
 time ArmoryDB is started. Command line flags, including flags used by Armory,
 will override config values. (Changing Armory's default values will require
 recompilation.) An example file that mirrors the default parameters used by
-Armory can be seen below. Yeah!
+Armory can be seen below.
 
 ```
 db-type="DB_SUPER"
