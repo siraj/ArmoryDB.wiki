@@ -132,8 +132,6 @@ make -j`nproc`
 ```bash
 %comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
 cd c:\projects\
-#at the time of writing two pull requestest are waiting to be merged #https://github.com/BlockSettle/ArmoryDB/pull/18
-#so assuming those patches are merged use the upstream BlockSettle ArmordyDB headless daemon.
 
 git clone https://github.com/BlockSettle/ArmoryDB.git
 cd c:\projects\ArmoryDB
