@@ -114,7 +114,7 @@ On Windows dependencies are handled automatically with vcpkg.Addtinally a proper
 * Windows 10 SDK at least one version (in our case 10.0.18363.xx)( these numbers can disappear so just for reference if it's a recent enough installation.)
 * Also double check MSVC build tools are installed. 
 
-### ArmoryDB
+### ArmoryDB build instructions for Ubuntu/MacOS
 
 The following steps will build ArmoryDB:
 
@@ -125,14 +125,15 @@ cd build
 cmake ..
 make -j`nproc`
 ```
+### ArmoryDB build instructions for Windows 10.
 
-On Windows the procedure is similar (tested with VS 2017):
+On Windows the procedure is similar (tested with VS 2019):
 
 Start Native Tools Command Prompt
 For example for `Community` edition:
 
 ```
-%comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat"
+%comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
 ```
 
 ```
