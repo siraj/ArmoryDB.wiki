@@ -127,20 +127,30 @@ make -j`nproc`
 ```
 ### ArmoryDB build instructions for Windows 10.
 
-On Windows the procedure is similar (tested with VS 2019):
+- Clone and Setup ArmodyDB and Build Environment.
 
-Start Native Tools Command Prompt
-For example for `Community` edition:
-
-```
+```bash
 %comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
-```
+cd c:\projects\
+#at the time of writing two pull requestest are waiting to be merged #https://github.com/BlockSettle/ArmoryDB/pull/18
+#so assuming those patches are merged use the upstream BlockSettle ArmordyDB headless daemon.
 
-```
-cd c:\path\to\ArmoryDB
+git clone https://github.com/BlockSettle/ArmoryDB.git
+cd c:\projects\ArmoryDB
 mkdir build
-cd build
-cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows
+```
+- Build VCPKG inside the build root.
+
+```bash
+git clone https://github.com/Microsoft/vcpkg.git
+cd vcpkg
+bootstrap-vcpkg.bat
+vcpkg integrate install
+vcpkg install libwebsockets --head
+```
+- Build ArmodyDB on Windows 10
+```bash
+cmake .. -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_CXX_FLAGS="/MP" -DCMAKE_C_FLAGS="/MP" -verbosity:quiet
 msbuild -m -p:BuildInParallel=true ALL_BUILD.vcxproj
 ```
 
