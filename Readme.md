@@ -27,6 +27,8 @@ Before you can run Armorydb you have to make sure you have successfully setup bi
 and example command would look like this.
 ```bash
 ./bitcoind --server --testnet --rest
+#if you saved all your settings to bitcoin.conf
+./bitcoind --conf=/home/<your_path>/.bitcon/bitcon.conf 
 ```
 
 For more information about `ArmoryDB` and the command-line parameters, see:
