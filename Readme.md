@@ -1,7 +1,7 @@
 # BlockSettle - `ArmoryDB` Headless Runtime
 
 This is a fork of [ArmoryDB](https://github.com/goatpig/BitcoinArmory) that produces
-a headless runtime of `ArmoryDB`. The wallet and trading platfrom from [blocksettle.com](http://blocksettle.com/) fully supports this version of ArmoryDB, and provided all the required UI tools to interact with the backend.
+a headless runtime of `ArmoryDB`. The wallet and trading platfrom from [blocksettle.com](http://blocksettle.com/) fully supports this version of ArmoryDB, and provides all the required UI tools to interact with the backend.
 
 ## Install ArmoryDB.
 BlockSettle provides binary distribution of the runtime for few platforms, including Ubuntu, Windows, and MacOS.
@@ -17,7 +17,7 @@ sudo apt-get install armorydb
 For more information and other available packages please visit our Launchpad page [launchpad.net/BlockSettle] (https://launchpad.net/~blocksettle/+archive/ubuntu/armorydb )
 
 ## Running `ArmoryDB`
-Before you can run Armorydb you have to make sure you have successfully setup bitcoin core on your system and fully synced. you can download the bitcoin core for your distribution from [bitcoin.org](https://bitcoin.org/en/download). You can select between "testnet" and "mainnet" depending on what you want to do. Optionally if you whish to save your bitcon core settings you can use [Bitcoin Core Config Generator](https://jlopp.github.io/bitcoin-core-config-generator/) to easily create a fully functional bitcon.conf file online. Please note that following parameters are important. 
+Before you can run Armorydb you have to make sure you have successfully setup bitcoin core on your system and it is fully synced. You can download the bitcoin core for your distribution from [bitcoin.org](https://bitcoin.org/en/download). You can select between "testnet" and "mainnet" depending on what you want to do. Optionally if you whish to save your bitcoin core settings you can use [Bitcoin Core Config Generator](https://jlopp.github.io/bitcoin-core-config-generator/) to easily create a fully functional bitcon.conf file online. Please note that the following parameters are important. 
 
 * enable server=1 or --server
 * disablewallert=0 
@@ -38,7 +38,7 @@ and the node are running on the same OS and, ideally, on the same storage
 device. The IP address of the Core node is hardcoded (localhost) and can't be
 changed without recompiling Armory (and changing the design at your own risk!).
 Only the node's port can be changed via the `satoshirpc-port` parameter. This
-design may be changed in the future.
+design may change in the future.
 
 It is possible for Armory and other clients to talk to ArmoryDB remotely.
 Possibilities for reaching ArmoryDB include placing ArmoryDB behind an HTTP
@@ -56,7 +56,7 @@ resolved. In addition, as Armory builds its own mempool by talking to the Core
 node, any relevant zero-confirmation transactions will be resolved by ArmoryDB.
 
 ### Start ArmoryDB headless Server.
-By default it will try to connect to your runnining bitcoin core RPC API, and also read data from your bitcoin core block files on your disk. if your bitcoin core configuration differs from the default and you have setup data directories on non standard locations, then you will also have to tell armorydb using command-line parameters or using a config file where it can locate the block files downloaded by bitcoin core. The supported parameters are listed at [Armorydb FAQ](https://btcarmory.com/docs/faq)
+By default it will try to connect to your running bitcoin core RPC API, and also read data from your bitcoin core block files on your disk. If your bitcoin core configuration differs from the default and you have setup data directories on non standard locations, then you will also have to tell armorydb using command-line parameters or using a config file where it can locate the block files downloaded by bitcoin core. The supported parameters are listed at [Armorydb FAQ](https://btcarmory.com/docs/faq)
 
 
 The database types are as follows:
