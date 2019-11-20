@@ -1,9 +1,20 @@
 # BlockSettle - `ArmoryDB` fork
 
 This is a fork of [ArmoryDB](https://github.com/goatpig/BitcoinArmory) that produces
-a headless runtime of `ArmoryDB`. The wallet and trading platfrom from [blocksettle.com](http://blocksettle.com/) fully
-fully supports this version of ArmoryDB, and provided all the required UI tools to interact with the the backend.
+a headless runtime of `ArmoryDB`. The wallet and trading platfrom from [blocksettle.com](http://blocksettle.com/) fully supports this version of ArmoryDB, and provided all the required UI tools to interact with the backend.
 
+## Install ArmoryDB.
+BlockSettle provides binary distribution of the runtime for few platforms, including Ubuntu, Windows, and MacOS.
+
+### Ubuntu 
+To install the binary release on Ubuntu, 
+```bash
+sudo add-apt-repository ppa:blocksettle/armorydb
+sudo apt-get update
+
+sudo apt-get install armorydb
+```
+For more information and other available packages please visit our Launchpad page [launchpad.net/BlockSettle] (https://launchpad.net/~blocksettle/+archive/ubuntu/armorydb )
 ## `ArmoryDB`
 
 For more information about `ArmoryDB` and the command-line parameters, see:
